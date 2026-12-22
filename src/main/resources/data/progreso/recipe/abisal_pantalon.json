@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "BRB",
+  "B B",
+  "B B"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:polished_blackstone"
+  },
+  "R": {
+   "item": "minecraft:redstone_block"
+  }
+ },
+ "result": {
+  "id": "progreso:abisal_pantalon",
+  "count": 1
+ }
+}

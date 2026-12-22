@@ -21,6 +21,7 @@ import net.minecraft.server.level.ServerPlayer;
 public class ProgresoMod implements ModInitializer {
     @Override
     public void onInitialize() {
+        Armadura.registrar();
         PayloadTypeRegistry.playC2S().register(Red.Pedir.TYPE, Red.Pedir.CODEC);
         PayloadTypeRegistry.playS2C().register(Red.Datos.TYPE, Red.Datos.CODEC);
 

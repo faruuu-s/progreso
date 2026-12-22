@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "B B",
+  "BRB",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:polished_blackstone"
+  },
+  "R": {
+   "item": "minecraft:redstone_block"
+  }
+ },
+ "result": {
+  "id": "progreso:abisal_pechera",
+  "count": 1
+ }
+}

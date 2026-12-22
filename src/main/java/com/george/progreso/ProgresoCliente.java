@@ -12,6 +12,7 @@ import org.lwjgl.glfw.GLFW;
 public class ProgresoCliente implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+        ArmaduraRender.registrar();
         KeyMapping tecla = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "key.progreso.abrir", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_J, "category.progreso"));
 

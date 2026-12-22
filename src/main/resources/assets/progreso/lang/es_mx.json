@@ -1,1 +1,8 @@
-{ "key.progreso.abrir": "Abrir mi progreso", "category.progreso": "Progreso Cobblemon" }
+{
+ "key.progreso.abrir": "Abrir mi progreso",
+ "category.progreso": "Progreso Cobblemon",
+ "item.progreso.abisal_casco": "Casco Abisal",
+ "item.progreso.abisal_pechera": "Pechera Abisal",
+ "item.progreso.abisal_pantalon": "Pantalon Abisal",
+ "item.progreso.abisal_botas": "Botas Abisales"
+}
