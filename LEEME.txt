@@ -1,0 +1,27 @@
+PROGRESO COBBLEMON (Fabric, Minecraft 1.21.1, Cobblemon 1.7.1 o superior)
+
+OJO: este codigo aun no se ha compilado ni probado en el juego.
+
+OPCION A - Compilar en GitHub (sin instalar nada)
+1. Crea un repositorio en github.com.
+2. Sube TODO el contenido de esta carpeta, incluida la carpeta .github
+   (es oculta: si no se sube, crea en la web el archivo .github/workflows/compilar.yml y pega su contenido).
+3. Pestana "Actions" > "Compilar mod" > espera el check verde.
+4. Descarga el artefacto "mod" y descomprimelo.
+
+OPCION B - En tu PC
+Instala JDK 21 y Gradle 8.12, abre una terminal en esta carpeta y ejecuta: gradle build
+El .jar queda en build/libs (usa el que NO termina en -sources).
+
+INSTALAR
+Pon el .jar en la carpeta mods del cliente y tambien del servidor, junto a
+Cobblemon, Fabric API y Fabric Language Kotlin.
+
+USAR
+Tecla J o /progreso
+/progreso medalla dar <jugador> roca      (necesita permisos de operador)
+/progreso medalla quitar <jugador> roca
+Medallas: roca agua electrica planta veneno psiquica fuego tierra
+
+Los porcentajes shiny/normal son sobre los Pokemon que tienes ahora en equipo y PC.
+El % de Pokedex es sobre las especies que has capturado.
